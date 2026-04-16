@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <EditText
+        android:id="@+id/edtNombre"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:hint="Nombre"/>
+
+    <EditText
+        android:id="@+id/edtEdad"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:hint="Edad"
+        android:layout_marginTop="10dp"/>
+
+    <Spinner
+        android:id="@+id/spCategoria"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnGuardar"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:text="Guardar"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>
